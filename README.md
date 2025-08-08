@@ -17,5 +17,6 @@ This project displays a developer card created from a single record of a shared 
 - JavaScript: DOM manipulation to dynamically create and display the developer card.
 
 ## Preview
-![Developer Card Preview]([https://socialify.git.ci/MRNMT/task-5.1?language=1&owner=1&name=1&stargazers=1&theme=Light](https://socialify.git.ci/MRNMT/task-5.1/image?language=1&owner=1&name=1&stargazers=1&theme=Light))
+![Developer Card Preview](https://socialify.git.ci/MRNMT/task-5.1/image?language=1&owner=1&name=1&stargazers=1&theme=Light)
+
 
